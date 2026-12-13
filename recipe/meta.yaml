@@ -3,7 +3,7 @@
 
 package:
   name: r-ore
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a43812f72849dba16ff1dac1d543fe8f7093c8db1d672ff59b7e9cefabb27c53
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
